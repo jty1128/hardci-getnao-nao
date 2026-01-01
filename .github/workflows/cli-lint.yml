@@ -1,12 +1,8 @@
 name: CLI Lint
 
 on:
-    push:
-        paths:
-            - 'cli/**'
-    pull_request:
-        paths:
-            - 'cli/**'
+  push:
+    branches: ["hardci300-*"]
 
 jobs:
     ruff:
